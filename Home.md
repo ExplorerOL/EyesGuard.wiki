@@ -4,7 +4,7 @@ This project was started in 2008, have several versions from me and Mihail Burya
 
 **Current ideas:**
  1. Check the last version and fix all remarks
- 2. Add new functionality: activity monitoring, different types of brakes, user profiles, additional notifications, password protection, statistics
+ 2. Add new functionality: activity monitoring, different types of brakes, user profiles, additional notifications, password protection, statistics, working time limitation
 
 I will be glad if you recommend you ideas too!
 
