@@ -1,6 +1,6 @@
 ## Welcome to the EyesGuard wiki!
 
-This project was started in 2008, have several versions from me and Mihail Buryakov. Then several years I had not time to develop and improve it. Now it is a trial to continue this project.
+This project was started in 2008 and includes  several versions from me and Mihail Buryakov. Then several years I had not time to develop and improve it. Now it is a trial to continue this project.
 
 **Current ideas:**
  1. Check the last version and fix all remarks
